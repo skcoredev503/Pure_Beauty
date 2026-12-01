@@ -1,0 +1,43 @@
+name: PURE BEAUTY
+COLOR: PRIMARY --> #F7F1E8  (main backgrounds, sections)
+       SECONDARY --> #542632 (navigation, headings, feature sections)
+       ACCENT --> #C5A46D (Buttons, icons, borders, highlights)
+       SUPPORTING --> #332629, #D9B9BF, #F3E9D6 (Supporting text)
+
+Font: Primary -->
+      Secondary -->
+      Supporting --> 
+
+
+Tagline: "Discover the art of Beauty" "Where Beauty Becomes Art"
+
+Design tips when recreating this in Figma
+- Main background: #F3E9E6
+- Primary burgundy: #542632
+- Button color: #7B3045
+- Heading font: Cormorant Garamond
+- Body font: Montserrat
+- Mobile frame: 390 × 844 px as a starting point.
+
+
+recolor DESIGN:
+
+COLOR
+PRIMARY_COLOR = #5B081E
+SECONDARY_COLOR = #F8F1ED;
+ACCENT_COLOR = #E8C7D0
+ACTION = #D6B36A
+MUTED_TEXT = #E8C7D0
+PURE_WHITE = #FFFFFF (active)
+
+TEXT 
+logo/heading: Cormorant Garamond
+paragraph/text: Montserrat
+
+font-size:
+1. logo: 2rem
+2. helping-text: .5rem
+3. Tagline: h1
+4. sections: h2
+5. paragraph: 1rem
+
