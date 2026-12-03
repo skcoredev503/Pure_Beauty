@@ -1,0 +1,17 @@
+.service-belt {
+    animation: scroll 5s linear infinite;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.slider:hover .service-belt {
+    animation-play-state: paused;
+}
